@@ -1,0 +1,66 @@
+.Skills-Container {  
+    display: flex;  
+    flex-direction: column;  
+    align-items: center;  
+    justify-content: center;  
+    text-align: center;  
+    padding: 20px;  
+    margin: 40px auto;  
+    background-color: transparent;  
+    border-radius: 10px; 
+  }  
+    
+  .Skills-Container .skill-mini-container {  
+    display: flex;  
+    justify-content: center;  
+    text-align: center;  
+    align-items: center;  
+    max-width: fit-content;  
+    margin: 0 auto;  
+    padding: 100px 0px;  
+  }  
+    
+.skill-container-box {  
+    background-color: #fff;  
+    border: 1px solid #66d9ef;  
+    border-radius: 10px;  
+    padding: 100px 100px;  
+    width: auto;  
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);  
+    margin-left: 100px;  
+    margin-right: 100px;  
+    text-align: center;  
+    cursor: pointer;  
+    font-size: xx-large;  
+    transition: all 0.3s ease-in-out;  
+  }  
+    
+  .skill-container-box:hover {  
+    border: 1px solid #66d9ef;  
+    box-shadow: 0 0 10px rgba(102, 217, 239, 0.5), 0 0 10px rgba(255, 105, 180, 0.5), 0 0 10px rgba(255, 215, 0, 0.5); /* Multicolor glow border effect */  
+    transform: scale(1.05);  
+  }
+  
+    
+  /* Heading Styles */  
+  h1 {  
+    font-size: 36px;  
+    font-weight: bold;  
+    color: #333;  
+    margin-bottom: 10px;  
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);  
+  }  
+    
+  @media (max-width: 768px) {  
+    .Skills-Container {  
+    width: 100%;  
+    padding: 10px;  
+    }  
+    
+    .skill-container-box {  
+    width: 100%;  
+    margin-left: 0;  
+    margin-right: 0;  
+    }  
+  }
+  

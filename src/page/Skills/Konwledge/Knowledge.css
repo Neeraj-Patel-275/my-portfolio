@@ -1,0 +1,25 @@
+.knowledge-main-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.knowledge-container {
+    /* display: flex; */
+    /* justify-content: center;
+    align-items: center; */
+    background: #02f892;
+    color: #000;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    /* text-align: center; */
+    width: fit-content;
+    /* height: 240px; */
+    padding: 150px 30px;
+    /* margin-top: 20px; */
+    margin: 40px 150px;
+    font-size: 40px;
+    cursor: pointer;
+}

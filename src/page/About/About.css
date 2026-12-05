@@ -1,0 +1,73 @@
+.aboutContainer {  
+    max-width: 1200px;  
+    margin: 40px auto;  
+    padding: 30px;  
+    background-color: #f9f9f9;  
+    border-radius: 10px;  
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);  
+    display: flex;  
+    flex-direction: column;  
+    align-items: center;  
+    justify-content: center;  
+    background-image: url('https://picsum.photos/1200/600');  
+    background-size: cover;  
+    background-position: center;  
+    background-repeat: no-repeat;  
+  }  
+    
+  .aboutContainer h1 {  
+    font-size: 36px;  
+    font-weight: bold;  
+    color: #333;  
+    margin-bottom: 20px;  
+    text-align: center;  
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);  
+    animation: fadeIn 1s ease-in-out;  
+  }  
+    
+  .aboutContainer p {  
+    font-size: 18px;  
+    line-height: 1.6;  
+    margin-bottom: 15px;  
+    color: #000;  
+    text-align: justify;  
+    animation: fadeIn 1s ease-in-out;  
+  }  
+    
+  @keyframes fadeIn {  
+    0% {  
+    opacity: 0;  
+    }  
+    100% {  
+    opacity: 1;  
+    }  
+  }  
+    
+  @media (max-width: 768px) {  
+    .aboutContainer {  
+    padding: 20px;  
+    }  
+    
+    .aboutContainer h1 {  
+    font-size: 24px;  
+    }  
+    
+    .aboutContainer p {  
+    font-size: 16px;  
+    }  
+  }  
+    
+  .aboutContainer h1:hover {  
+    color: #ffcc00;  
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);  
+  }  
+    
+  .aboutContainer p:hover {  
+    color: #ffcc00;  
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);  
+  }  
+    
+  .aboutContainer h1, .aboutContainer p {  
+    transition: all 0.3s ease-in-out;  
+  }
+  

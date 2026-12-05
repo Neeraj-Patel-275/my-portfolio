@@ -1,0 +1,275 @@
+.Qualification {
+    position: relative;
+    isolation: isolate;
+
+    min-height: 100vh;
+    padding: 85px 40px;
+
+    background-image: url('../../assets/portfoilo3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.Qualification::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 15, 20, 0.58);
+    z-index: -1;
+}
+
+
+.qualification-content {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.qualification-header {
+    text-align: center;
+    margin-bottom: 65px;
+    animation: qualificationFade 0.8s ease;
+}
+
+.qualification-subtitle {
+    display: inline-block;
+
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+
+    color: #ffcc00;
+    margin-bottom: 12px;
+}
+
+.qualification-header h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+
+    color: #ffffff;
+    margin: 0 0 15px;
+
+    text-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+.qualification-header p {
+    font-size: 16px;
+    color: #e5e5e5;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.qualification-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+    align-items: stretch;
+}
+
+.qualification-box {
+    position: relative;
+
+    background: #ffffff;
+
+    border-radius: 14px;
+    padding: 35px 28px;
+
+    min-height: 340px;
+    box-sizing: border-box;
+
+    border-top: 5px solid #e85d27;
+
+    box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+
+    animation: qualificationFade 1s ease;
+}
+
+.qualification-box:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+}
+
+.qualification-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.qualification-number {
+    font-size: 2.8rem;
+    font-weight: 800;
+
+    color: #eebd00;
+    line-height: 1;
+}
+
+.qualification-level {
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+    color: #e85d27;
+
+    background: #fff1eb;
+
+    padding: 8px 10px;
+    border-radius: 20px;
+}
+
+.qualification-details {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.qualification-title {
+    font-size: clamp(20px, 2vw, 24px);
+    line-height: 1.4;
+
+    color: #20232a;
+    font-weight: 700;
+
+    margin: 0 0 18px;
+}
+
+.qualification-school {
+    font-size: 17px;
+    font-weight: 600;
+
+    color: #e85d27;
+
+    margin: 0 0 8px;
+}
+
+.qualification-location {
+    font-size: 14px;
+    color: #777777;
+
+    margin: 0;
+}
+
+.qualification-divider {
+    width: 340px;
+    height: 3px;
+
+    background: #ffcc00;
+
+    margin: 22px 0;
+}
+
+.qualification-description {
+    font-size: 15px;
+    line-height: 1.8;
+
+    color: #555555;
+
+    margin: 0;
+}
+
+
+@keyframes qualificationFade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@media (max-width: 1000px) {
+
+    .qualification-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .Qualification {
+        padding: 75px 30px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .Qualification {
+        padding: 65px 20px;
+        background-attachment: scroll;
+    }
+
+    .qualification-header {
+        margin-bottom: 40px;
+    }
+
+    .qualification-header h1 {
+        font-size: 2.2rem;
+    }
+
+    .qualification-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .qualification-header p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .qualification-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .qualification-box {
+        min-height: auto;
+        padding: 30px 24px;
+    }
+
+    .qualification-card-top {
+        margin-bottom: 25px;
+    }
+
+    .qualification-number {
+        font-size: 2.4rem;
+    }
+
+}
+
+/* Smaller mobile screens */
+
+@media (max-width: 380px) {
+
+    .qualification-header h1 {
+        font-size: 1.9rem;
+    }
+
+    .qualification-level {
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+
+}
