@@ -1,5 +1,5 @@
 import './home.css';
-import picture from "../../assets/myImage.jpg";
+import picture from "../../assets/user-default.jpg";
 
 function Home() {
     return (
