@@ -1,5 +1,4 @@
 import './home.css';
-import Footer from '../../components/Footer';
 import picture from "../../assets/myImage.jpg";
 
 function Home() {

@@ -28,15 +28,13 @@ const Footer = () => {
           <h3>Quick Links</h3>
           <ul>
             <li><a href="/About">About</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Blog</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="/Contact">Contact</a></li>
           </ul>
         </div>
       </div>
       <div className="footer-bottom">
         <p>© {new Date().getFullYear()} Your Company Name. All rights reserved.</p>
-        <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        <p><a href="/Privacy-Policy">Privacy Policy</a> | <a href="/Terms-of-Service">Terms of Service</a></p>
       </div>
     </footer>
   );
