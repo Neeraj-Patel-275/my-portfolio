@@ -15,7 +15,7 @@ function Home() {
                     <p className='mySelf'>
                         <h1> Welcome to My Profile</h1>
                         <p>
-                            Hello! I’m Neeraj Ajay Patel, currently in my first year of pursuing a Masters of Computer Applications (MCA) at Hiray College. My studies have provided me with a strong foundation in programming, web development, database management, and software engineering.
+                            Hello! I’m Neeraj Ajay Patel, currently in my first year of a Masters of Computer Applications (MCA) at Hiray College. My studies have provided me with a strong foundation in programming, web development, database management, and software engineering.
                         </p>
 
 
